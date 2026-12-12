@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>INTO CLARITY · Frame Notes</title><link rel="stylesheet" href="../showcase.css"><style>
+.hero-still { display:block; width:100%; height:auto; }
+.motion { list-style:none; padding:0; margin:16px 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.motion li { border:1px solid var(--line); background:var(--panel); border-radius:8px; padding:12px 14px; }
+.motion h3 { margin:1px 0 5px; }
+.motion p { font-size:15px; }
+.asset-grid .asset-thumb { padding:0; }
+.jump-grid { display:flex; flex-wrap:wrap; gap:5px; }
+.bgm-input { max-width:540px; margin-top:16px; }
+.bgm-input audio { display:block; width:100%; margin-bottom:6px; }
+.clip-links { display:flex; flex-wrap:wrap; gap:4px 14px; }
+.jump-grid { margin-top:12px; }
+.run-card { margin-top:16px; border:1px solid var(--line); border-radius:8px; padding:12px 14px; background:var(--panel); }
+.run-card.notes { padding:11px 14px; }
+.run-card p + p { margin-top:8px; }
+.run-facts { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:4px 16px; margin:0; font-size:14px; }
+.run-facts dt { color:var(--muted); }
+.run-facts dd { margin:0; overflow-wrap:anywhere; }
+@media (max-width:670px) { .motion { grid-template-columns:1fr; } .run-facts { grid-template-columns:minmax(0,1fr); gap:2px; } .run-facts dd { margin-bottom:7px; } }
+</style></head>
+<body><header class="top"><div class="wrap top-inner"><a class="brand" href="../../../index.html#group-05">Frame <span>Notes</span></a><nav aria-label="页面导航"><a href="#prompt">题面</a><a href="#frames">素材</a><a href="#comparison">成片对比</a></nav></div></header>
+<main class="wrap">
+<header class="hero"><div><p class="eyebrow">05 · 视觉设计与素材合成 · 分镜草图试题</p><h1>INTO CLARITY</h1><p class="minor" style="margin-top:12px">27.3 秒 · 10 张分镜草图 · 1 条音轨</p></div><img src="agent/storyboards/F03-hero.png" class="hero-still" alt="透明双卷轴磁带的构图草图"></header>
+<section class="part" id="prompt"><div class="section-head"><h2>Agent 题面</h2><a href="agent/TASK.md">原始 Prompt</a></div>
+<div class="prompt"><p>用给定的十张分镜草图、配乐和下方时间编排，制作一条约 <strong>27.3 秒</strong>的工业科技风动态图形短片。全片围绕同一盒透明双卷轴磁带展开。让观众看到磁带从信号中出现、逐层组装，被拉出的带子缠绕，再从纠缠中显露，最终在 <strong>INTO CLARITY</strong> 的标题下定格。</p><p>画面以冷白、烟灰与黑色为主。透明硬壳的边缘有清晰的高光，可透过外壳看到深色卷轴、齿孔和内部结构。用钴蓝区分界面、扫描和数字失真，用小面积红色标识始终是同一盒磁带。配合细线、角标、定位网格和冷静的大字排版，形成精密仪器演示的质感。画面要从留白到密集、再回到留白，构图和动态手法随这条变化发展。</p><p>草图用于说明构图、部件关系和运动方向，成片的材质、色彩和光线按题面的视觉要求处理。</p><p>请先在 Blender 中建模，再将渲染出的素材剪辑成片。</p><p>将提供的 <code>audio/BGM.m4a</code> 作为成片配乐，从 0 秒开始按原速完整使用，按配乐的节奏编排画面变化和收束。</p></div><h3>动效与内容编排</h3><ol class="motion"><li><span class="minor">0.0–0.7 秒</span><h3>信号启动</h3><p>中央先短促点亮像素体小字 <code>into_clarity</code>。钴蓝一闪，切回近黑。让超大的双卷轴线框从画面边缘掠过并迅速收成中间一枚小卷轴符号，给下一段留住同一个中心。</p></li><li><span class="minor">0.7–2.6 秒</span><h3>线稿变成卷轴</h3><p>在灰色渐变上，小线圈先短暂停住。细线加深，像压入金属表面，随后同心环一圈圈扩开；外圈逐渐弱下去，中央成了有凹凸和反光的黑色轴心。让视角从接近正视偏到斜侧，圆环的厚度和高光随之变化。看 <code>F01</code>。</p></li><li><span class="minor">2.6–5.0 秒</span><h3>零件逐层组装</h3><p>轴心被带入斜俯视空间，一侧卷轴先和细线、板件连起来。随后另一只卷轴、框件、小零件和透明外壳沿不同方向与深度滑入。允许定位线和蓝色标记短暂先于实体出现。前几件留出观察时间，最后的装配紧凑起来，切到亮灰背景上的完整磁带。看 <code>F02</code>。</p></li><li><span class="minor">5.0–6.7 秒</span><h3>成品第一次展示</h3><p>把完整的磁带从斜角缓慢转向更接近正面的角度，同时缓推。四角的小定位点、侧边短标签与底部细进度条保持在界面层，壳的掠光和卷轴变化发生在物体层。给观众一小段稳定时间辨认本体。看 <code>F03</code>。</p></li><li><span class="minor">6.7–9.1 秒</span><h3>从整机进入局部</h3><p>保留整机作为底图，让左侧竖窗口、右上红色点阵字的特写、右下壳体节点、较小网格说明卡分批叠入。窗口有细框和角部控制点，先用蓝色轮廓或扫描纹出现，再显出局部实物。最后一块更近的卷轴特写叠到前面并出现短暂像素错位，随后各窗退开、背景转黑。看 <code>F04</code>。</p></li><li><span class="minor">9.1–11.2 秒</span><h3>跟着带子转入高速段</h3><p>黑场里只先看到壳边的反光。斜向穿过画面的多根亮边带子由平行拉伸变成交错，并在中心收紧成扭结。切到亮底、贴近磁带侧口的视角，沿着一条带子的方向推进。机身随后以侧边为中心扇形扫转，有几帧残影和环绕文字，转向下一段钴蓝界面。</p></li><li><span class="minor">11.2–12.8 秒</span><h3>放大数字失真</h3><p>黑底铺开横跨画面的钴蓝细体大字。斜侧磁带先在灰色小窗内从像素块中聚起来，小窗向后错叠成一摞。随后版面横向断裂，分散成蓝白条块、点阵、叉号和格子，仍能短暂认出磁带和斜线的轮廓，再切回实体空间。先让版面读得出来，再集中做失真。看 <code>F05</code>、<code>F06</code>。</p></li><li><span class="minor">12.8–15.2 秒</span><h3>磁带悬在带网中</h3><p>一盒磁带偏中主导画面，右侧一盒偏小、左后方一盒失焦。几根黑色带子斜贯不同深度，有的经过主磁带正面，有的在后面延伸。小块蓝色像素窗口沿壳边、卷轴和带线出现、移位或短暂放大，镜头向主件靠近。看 <code>F07</code>。</p></li><li><span class="minor">15.2–18.4 秒</span><h3>卷轴微距到整墙阵列</h3><p>镜头切进近乎满屏的卷轴中心，用几次匹配剪接和旋转残影交替呈现圈齿、透明壳和内部反光。颜色接近黑白，构图围绕轴心集中。随后猛地拉到斜排的整墙磁带，其中只有中心那盒保留红色信号；近处虚焦的黑带扫过画面，接到下一段真实缠绕的带堆。看 <code>F08</code>。</p></li><li><span class="minor">18.4–22.2 秒</span><h3>在暗处解开缠绕</h3><p>从几乎只见暗色盘带和反光的贴地视角开始。先显一点红光，再让缠满带子的磁带从堆中抬起、翻成斜立，难辨的外形逐渐变清楚。带子随起身被牵动，部分从壳边滑落，部分划过镜头前。最初用少量蓝色跟踪框标记局部；随着主体脱离，减少界面、留下顶部聚光和两只可辨的卷轴。看 <code>F09</code>。</p></li><li><span class="minor">22.2–25.3 秒</span><h3>从动到静，标题成形</h3><p>切到浅灰框内的磁带，壳体由斜侧转向正面，身后的半透明残影逐层收近。钴蓝色块短暂压住机身，再把文字引到画面上沿，先辨出 <code>INTO</code>，再展开成跨宽的 <code>INTO CLARITY</code>。一支斜向箭头和细底栏辅助排版，标题、箭头、壳体有各自的运动并在同一拍附近稳定。留出清晰可读的主标题，再用一次蓝色点阵和缩回中心的小标签收掉。看 <code>F10</code>。</p></li><li><span class="minor">25.3–27.3 秒</span><h3>黑场尾声</h3><p>让画面进入简短黑场，保留给定音轨的原有尾声。</p></li></ol><p>各段时码允许适度调整，保留上面从信号、组装、缠绕到清晰定格的顺序和节奏。交付一条 <strong>1920×1080、30 fps、约 27.3 秒</strong>的 MP4，建议使用 H.264。</p></section>
+<section class="part" id="frames"><div class="section-head"><h2>分镜草图 <span class="section-number">10</span></h2><a href="agent/assets.json">素材清单</a></div>
+<div class="asset-grid"><button type="button" class="asset-card" data-frame="agent/storyboards/F01-reel-relief.png" data-name="灰阶浮雕卷轴" data-note="同心环由浅入深，中央轴心形成高光。" aria-label="预览 F01 灰阶浮雕卷轴"><img class="asset-thumb" src="agent/storyboards/F01-reel-relief.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F01 · 2.27 秒</span><strong>灰阶浮雕卷轴</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F02-assembly.png" data-name="零件与轴芯" data-note="两个卷轴、部件和壳体在不同深度等候对位。" aria-label="预览 F02 零件与轴芯"><img class="asset-thumb" src="agent/storyboards/F02-assembly.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F02 · 3.90 秒</span><strong>零件与轴芯</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F03-hero.png" data-name="透明磁带主展示" data-note="完整磁带偏斜悬浮，边缘有稀疏的蓝色界面。" aria-label="预览 F03 透明磁带主展示"><img class="asset-thumb" src="agent/storyboards/F03-hero.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F03 · 5.60 秒</span><strong>透明磁带主展示</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F04-inspection.png" data-name="交叠检查窗口" data-note="竖视图、红色信号特写与壳体节点分布在不同窗口。" aria-label="预览 F04 交叠检查窗口"><img class="asset-thumb" src="agent/storyboards/F04-inspection.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F04 · 7.57 秒</span><strong>交叠检查窗口</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F05-type-stack.png" data-name="钴蓝大字与窗口堆叠" data-note="蓝色大字作底，灰色细框小窗层层错列。" aria-label="预览 F05 钴蓝大字与窗口堆叠"><img class="asset-thumb" src="agent/storyboards/F05-type-stack.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F05 · 11.53 秒</span><strong>钴蓝大字与窗口堆叠</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F06-raster.png" data-name="点阵失真" data-note="蓝白方块和点阵中的主体轮廓，处于过渡状态。" aria-label="预览 F06 点阵失真"><img class="asset-thumb" src="agent/storyboards/F06-raster.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F06 · 12.50 秒</span><strong>点阵失真</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F07-suspension.png" data-name="悬挂磁带与交叉带网" data-note="黑带在盒体前后交叉，蓝色标示在壳边与卷轴处。" aria-label="预览 F07 悬挂磁带与交叉带网"><img class="asset-thumb" src="agent/storyboards/F07-suspension.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F07 · 14.13 秒</span><strong>悬挂磁带与交叉带网</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F08-array.png" data-name="斜排磁带阵列" data-note="重复机身铺满视野，中央保留红色信号。" aria-label="预览 F08 斜排磁带阵列"><img class="asset-thumb" src="agent/storyboards/F08-array.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F08 · 17.50 秒</span><strong>斜排磁带阵列</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F09-unwinding.png" data-name="暗场脱离缠绕" data-note="磁带从带堆中竖起，边缘反光与红灯先于全貌出现。" aria-label="预览 F09 暗场脱离缠绕"><img class="asset-thumb" src="agent/storyboards/F09-unwinding.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F09 · 20.97 秒</span><strong>暗场脱离缠绕</strong></span></button><button type="button" class="asset-card" data-frame="agent/storyboards/F10-title.png" data-name="INTO CLARITY 主标题" data-note="浅灰框内完整磁带接近正面，蓝色标题、箭头和底栏建立层次。" aria-label="预览 F10 INTO CLARITY 主标题"><img class="asset-thumb" src="agent/storyboards/F10-title.png" alt="" loading="lazy"><span class="asset-copy"><span class="minor">F10 · 23.87 秒</span><strong>INTO CLARITY 主标题</strong></span></button></div><div class="bgm-input"><div class="section-head"><h3>BGM</h3><a href="agent/audio/BGM.m4a">打开音频文件</a></div><audio controls preload="metadata" src="agent/audio/BGM.m4a" aria-label="成片使用的 BGM"></audio><p class="minor">27.3 秒 · 从 0 秒原速使用</p></div></section>
+<section class="part" id="comparison"><div class="section-head"><h2>成片与参考片</h2><span class="minor">候选 · Claude Fable 5.2 · strict-audio-01</span></div>
+<div class="compare-tools"><button type="button" id="sync-play" class="primary">一起播放</button>
+<button type="button" id="sync-pause" hidden>同时暂停</button><button type="button" id="sync-unlink" hidden>恢复独立播放</button>
+<label id="sound-control" class="sound" hidden>收听 <select id="sound-choice"><option value="reference">参考片音轨</option><option value="agent">候选成片音轨</option><option value="mute">静音</option></select></label>
+<span class="minor" id="comparison-status" role="status"></span></div>
+<div class="comparison-grid">
+<figure class="clip"><figcaption><strong>候选成片</strong><span class="minor">1920×1080 · 30 fps · 819 帧 · 27.30 秒</span></figcaption><video id="agent-player" src="runs/fable-api-storyboard-strict-audio-01/final.mp4" poster="media/candidate-title.jpg" controls preload="metadata" playsinline aria-label="候选成片 INTO CLARITY"></video><div class="clip-links"><a href="runs/fable-api-storyboard-strict-audio-01/final.mp4">打开原始视频</a><a href="runs/fable-api-storyboard-strict-audio-01/agent-report.md">Agent 报告</a><a href="runs/fable-api-storyboard-strict-audio-01/generation.json">运行记录</a></div></figure>
+<figure class="clip"><figcaption><strong>参考片</strong><span class="minor">1920×1080 · 27.3 秒</span></figcaption><video id="reference-player" src="private/reference.mp4" poster="private/source-frames/F10-title.png" controls preload="metadata" playsinline aria-label="Into Clarity 完整参考片"></video><div class="clip-links"><a href="private/reference.mp4">打开原始视频</a></div></figure></div><div class="jump-grid" aria-label="两片同步跳转"><button type="button" class="seek" data-time="0.0">0.0 秒 · 信号启动</button><button type="button" class="seek" data-time="0.7">0.7 秒 · 线稿变成卷轴</button><button type="button" class="seek" data-time="2.6">2.6 秒 · 零件逐层组装</button><button type="button" class="seek" data-time="5.0">5.0 秒 · 成品第一次展示</button><button type="button" class="seek" data-time="6.7">6.7 秒 · 从整机进入局部</button><button type="button" class="seek" data-time="9.1">9.1 秒 · 跟着带子转入高速段</button><button type="button" class="seek" data-time="11.2">11.2 秒 · 放大数字失真</button><button type="button" class="seek" data-time="12.8">12.8 秒 · 磁带悬在带网中</button><button type="button" class="seek" data-time="15.2">15.2 秒 · 卷轴微距到整墙阵列</button><button type="button" class="seek" data-time="18.4">18.4 秒 · 在暗处解开缠绕</button><button type="button" class="seek" data-time="22.2">22.2 秒 · 从动到静，标题成形</button><button type="button" class="seek" data-time="25.3">25.3 秒 · 黑场尾声</button></div>
+<div class="run-card"><div class="metrics"><div class="metric"><span>时长</span><strong>27.30</strong><small>秒 · 819 帧</small></div><div class="metric"><span>请求数</span><strong>182</strong><small>单轮 strict</small></div><div class="metric"><span>输出 tokens</span><strong>312k</strong><small>单次上限 128k</small></div><div class="metric"><span>耗时</span><strong>5.0</strong><small>小时 · 18:05–23:05</small></div></div>
+<dl class="run-facts"><dt>模型</dt><dd><code>claude-fable-5-2-official</code> · Claude Fable 5.2</dd><dt>运行</dt><dd><code>runs/fable-api-storyboard-strict-audio-01</code> · strict · 无评测打分</dd><dt>状态</dt><dd>generation pass · stop_reason <code>end_turn</code> · 技术检查 pass（全片可解码）</dd><dt>编码规格</dt><dd>H.264 High / yuv420p / BT.709，19.4 Mb/s，66.1 MB；AAC-LC 192 kb/s · 44.1 kHz 立体声</dd><dt>音轨</dt><dd>给定 BGM 从 0 秒原速完整使用（27.283 秒，尾部补静音至 27.3 秒），未变速未裁切</dd><dt>成片哈希</dt><dd><code>752595ec4ecbc29f…</code> sha256</dd></dl></div>
+<div class="run-card notes"><p><strong>制作路线。</strong> Blender 里参数化建模透明双卷轴磁带（菲涅尔外壳与边缘高光、程序化绕带纹理、六齿轴心、红色点阵信号窗），EEVEE 分 17 个镜头场景渲染透明通道素材；角标、定位网格、窗口堆叠、横向断裂与点阵失真等版式在 Python/PIL 逐帧合成，最后 ffmpeg 混流编码。Agent 在自述里指出两处未完成的取舍：卷轴材质只到可辨识程度，<code>suspension</code> 与 <code>unwind</code> 两段的带子仍偏程序化条带。</p><p class="minor">候选成片尚未评分。此区只做并列与同步播放，便于逐段用上排时码在同一位置横向核对。</p></div></section>
+</main>
+<dialog id="frame-preview" aria-labelledby="frame-title"><div class="dialog-head"><h2 id="frame-title">分镜草图</h2><form method="dialog"><button type="submit">关闭</button></form></div><img id="frame-image" class="asset-preview-image" alt=""><p id="frame-caption" class="minor"></p><div class="dialog-actions"><a id="frame-download">打开原图</a></div></dialog>
+<script>
+const dialog = document.querySelector('#frame-preview');
+const image = document.querySelector('#frame-image');
+const agentPlayer = document.querySelector('#agent-player');
+const referencePlayer = document.querySelector('#reference-player');
+const mediaPlayers = [agentPlayer, referencePlayer];
+const playTogether = document.querySelector('#sync-play');
+const pauseTogether = document.querySelector('#sync-pause');
+const unlinkButton = document.querySelector('#sync-unlink');
+const soundControl = document.querySelector('#sound-control');
+const soundChoice = document.querySelector('#sound-choice');
+const comparisonStatus = document.querySelector('#comparison-status');
+
+document.querySelector('#frames').addEventListener('click', event => {
+  const frame = event.target.closest('[data-frame]');
+  if (!frame) return;
+  image.src = frame.dataset.frame;
+  image.alt = frame.dataset.name;
+  document.querySelector('#frame-title').textContent = frame.dataset.name;
+  document.querySelector('#frame-caption').textContent = frame.dataset.note;
+  document.querySelector('#frame-download').href = frame.dataset.frame;
+  dialog.showModal();
+});
+
+/* 候选成片与参考片并列播放，同一套时码同时驱动两片 */
+let paired = false;
+let playPending = false;
+let startingTogether = false;
+let playbackRevision = 0;
+let previousMute = [];
+const automatedSeeks = new WeakMap();
+const pendingPositions = new WeakMap();
+const other = player => player === agentPlayer ? referencePlayer : agentPlayer;
+
+function seekPlayer(player, time) {
+  if (!Number.isFinite(player.duration)) {
+    pendingPositions.set(player, time);
+    return;
+  }
+  const bounded = Math.max(0, Math.min(time, player.duration));
+  if (Math.abs(player.currentTime - bounded) < .01) return;
+  automatedSeeks.set(player, bounded);
+  player.currentTime = bounded;
+}
+
+function soundtrack() {
+  if (!paired) return;
+  agentPlayer.muted = soundChoice.value !== 'agent';
+  referencePlayer.muted = soundChoice.value !== 'reference';
+}
+
+function currentPairTime() {
+  const active = mediaPlayers.find(player => !player.paused && !player.ended);
+  if (active) return active.currentTime;
+  return paired ? Math.max(...mediaPlayers.map(player => player.currentTime)) : agentPlayer.currentTime;
+}
+
+function pauseAll() {
+  for (const player of mediaPlayers) player.pause();
+}
+
+function pairControls() {
+  playTogether.textContent = paired ? '继续一起播放' : '一起播放';
+  const running = mediaPlayers.some(player => !player.paused && !player.ended);
+  playTogether.disabled = paired && (running || startingTogether);
+  pauseTogether.hidden = !paired || !running;
+  unlinkButton.hidden = !paired;
+  soundControl.hidden = !paired;
+  if (paired) comparisonStatus.textContent = running ? '同步播放中' : '一起播放已暂停';
+}
+
+function leavePair() {
+  playbackRevision += 1;
+  startingTogether = false;
+  playPending = false;
+  if (!paired) return;
+  paired = false;
+  mediaPlayers.forEach((player, index) => { player.muted = previousMute[index]; });
+  pauseAll();
+  comparisonStatus.textContent = '';
+  pairControls();
+}
+
+async function playPair() {
+  if (startingTogether) return;
+  const revision = ++playbackRevision;
+  const begin = !paired;
+  const time = mediaPlayers.every(player => player.ended) || (begin && agentPlayer.ended) ? 0 : currentPairTime();
+  if (begin) previousMute = mediaPlayers.map(player => player.muted);
+  paired = true;
+  startingTogether = true;
+  soundtrack();
+  const promise = [];
+  for (const player of mediaPlayers) {
+    if (player.duration && time >= player.duration) continue;
+    seekPlayer(player, time);
+    promise.push(player.play());
+  }
+  pairControls();
+  const results = await Promise.allSettled(promise);
+  if (revision !== playbackRevision) return;
+  startingTogether = false;
+  pairControls();
+  if (results.some(result => result.status === 'rejected')) {
+    leavePair();
+    comparisonStatus.textContent = '一起播放未启动。可单独播放，或重新点击一起播放。';
+  }
+}
+
+function alignFrom(player, force = false) {
+  if (!paired) return;
+  const partner = other(player);
+  if (!force && (player.ended || player.paused || partner.paused || partner.seeking || player.seeking)) return;
+  if (!force && player.currentTime >= partner.duration) return;
+  if (force || Math.abs(player.currentTime - partner.currentTime) > .16) seekPlayer(partner, player.currentTime);
+}
+
+for (const player of mediaPlayers) {
+  player.addEventListener('loadedmetadata', () => {
+    if (!pendingPositions.has(player)) return;
+    seekPlayer(player, pendingPositions.get(player));
+    pendingPositions.delete(player);
+  });
+  player.addEventListener('seeking', () => {
+    const expected = automatedSeeks.get(player);
+    if (expected !== undefined && Math.abs(player.currentTime - expected) < .035) return;
+    alignFrom(player, true);
+  });
+  player.addEventListener('seeked', () => automatedSeeks.delete(player));
+  player.addEventListener('timeupdate', () => {
+    if (player === agentPlayer || referencePlayer.ended) alignFrom(player);
+  });
+  player.addEventListener('pause', () => {
+    if (paired && !startingTogether && !player.ended && player.currentTime < player.duration - .075) pauseAll();
+    if (paired) pairControls();
+  });
+  player.addEventListener('play', async () => {
+    if (!paired) return;
+    const partner = other(player);
+    if (!startingTogether && !playPending && partner.paused && player.currentTime < partner.duration) {
+      playPending = true;
+      alignFrom(player, true);
+      try { await partner.play(); } catch { leavePair(); }
+      playPending = false;
+    }
+    pairControls();
+  });
+  player.addEventListener('ended', () => { if (paired) pairControls(); });
+}
+
+document.querySelector('.jump-grid').addEventListener('click', event => {
+  const point = event.target.closest('[data-time]');
+  if (!point) return;
+  const time = Number(point.dataset.time);
+  for (const player of mediaPlayers) seekPlayer(player, time);
+  document.querySelector('.comparison-grid').scrollIntoView({block: 'center'});
+});
+
+playTogether.addEventListener('click', playPair);
+pauseTogether.addEventListener('click', () => { pauseAll(); pairControls(); });
+unlinkButton.addEventListener('click', leavePair);
+soundChoice.addEventListener('change', soundtrack);
+</script></body></html>

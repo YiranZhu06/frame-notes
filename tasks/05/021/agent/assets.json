@@ -1,0 +1,91 @@
+[
+  {
+    "id": "F01",
+    "file": "storyboards/F01-reel-relief.png",
+    "time_s": 2.267,
+    "title": "灰阶浮雕卷轴",
+    "description": "同心环由浅入深，中央轴心形成高光。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F02",
+    "file": "storyboards/F02-assembly.png",
+    "time_s": 3.9,
+    "title": "零件与轴芯",
+    "description": "两个卷轴、部件和壳体在不同深度等候对位。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F03",
+    "file": "storyboards/F03-hero.png",
+    "time_s": 5.6,
+    "title": "透明磁带主展示",
+    "description": "完整磁带偏斜悬浮，边缘有稀疏的蓝色界面。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F04",
+    "file": "storyboards/F04-inspection.png",
+    "time_s": 7.567,
+    "title": "交叠检查窗口",
+    "description": "竖视图、红色信号特写与壳体节点分布在不同窗口。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F05",
+    "file": "storyboards/F05-type-stack.png",
+    "time_s": 11.533,
+    "title": "钴蓝大字与窗口堆叠",
+    "description": "蓝色大字作底，灰色细框小窗层层错列。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F06",
+    "file": "storyboards/F06-raster.png",
+    "time_s": 12.5,
+    "title": "点阵失真",
+    "description": "蓝白方块和点阵中的主体轮廓，处于过渡状态。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F07",
+    "file": "storyboards/F07-suspension.png",
+    "time_s": 14.133,
+    "title": "悬挂磁带与交叉带网",
+    "description": "黑带在盒体前后交叉，蓝色标示在壳边与卷轴处。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F08",
+    "file": "storyboards/F08-array.png",
+    "time_s": 17.5,
+    "title": "斜排磁带阵列",
+    "description": "重复机身铺满视野，中央保留红色信号。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F09",
+    "file": "storyboards/F09-unwinding.png",
+    "time_s": 20.967,
+    "title": "暗场脱离缠绕",
+    "description": "磁带从带堆中竖起，边缘反光与红灯先于全貌出现。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "F10",
+    "file": "storyboards/F10-title.png",
+    "time_s": 23.867,
+    "title": "INTO CLARITY 主标题",
+    "description": "浅灰框内完整磁带接近正面，蓝色标题、箭头和底栏建立层次。",
+    "kind": "storyboard-sketch"
+  },
+  {
+    "id": "A01",
+    "file": "audio/BGM.m4a",
+    "kind": "audio",
+    "time_s": 0.0,
+    "duration_s": 27.283,
+    "title": "BGM · 原片完整音轨",
+    "description": "从片头按原速使用，按播放时间编排画面。"
+  }
+]

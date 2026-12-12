@@ -1,0 +1,23 @@
+{
+  "model": "claude-fable-5-2-official",
+  "provider": "Discovery TokenPlan",
+  "case": "INTO CLARITY",
+  "started_at": "2026-12-12T10:05:30.911622+00:00",
+  "finished_at": "2026-12-12T15:05:27.807988+00:00",
+  "input_asset_count": 11,
+  "request_count": 182,
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 32866220,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 312313
+  },
+  "max_output_tokens": 128000,
+  "strict": true,
+  "resumed": true,
+  "evaluation": false,
+  "status": "pass",
+  "workspace_output": "INTO_CLARITY.mp4",
+  "video_sha256": "752595ec4ecbc29f670a5901d810070168d266a5dc6beac6420c507e83fa8027"
+}
